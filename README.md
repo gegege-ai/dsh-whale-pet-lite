@@ -5,6 +5,20 @@
 
 ![待机](docs/idle.jpg)
 
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [小鲸鱼桌宠（原创精简版）](#小鲸鱼桌宠原创精简版)
+  - [功能](#功能)
+  - [直接看 demo（不用装插件）](#直接看-demo不用装插件)
+  - [作为 DSH 插件安装](#作为-dsh-插件安装)
+  - [API](#api)
+  - [结构](#结构)
+  - [许可](#许可)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 ## 功能
 
 | 能力 | 说明 |
